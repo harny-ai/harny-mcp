@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.harny/harness",
+  "description": "Per-user memory, connected accounts, permitted actions and the action record for your agents.",
+  "title": "Harny",
+  "repository": {
+    "url": "https://github.com/harny-ai/skills",
+    "source": "github",
+    "id": "1449015330"
+  },
+  "version": "0.2.0",
+  "websiteUrl": "https://harny.ai",
+  "icons": [
+    {
+      "src": "https://console.harny.ai/icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://console.harny.ai/icon-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.harny.ai",
+      "headers": [
+        {
+          "description": "Optional. Without a key, call the provision_app tool: it creates an app and its key, no account needed. Then send: Bearer <app key>.",
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}

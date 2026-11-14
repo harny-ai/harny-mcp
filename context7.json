@@ -1,0 +1,11 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Harny",
+  "description": "Per-user memory, connected accounts, permitted actions and the action record for your agents. Hosted MCP server at https://mcp.harny.ai; setup guide at https://harny.ai/auth.md.",
+  "rules": [
+    "Without a key, the MCP server offers one tool, provision_app, which makes an app and its key with no account. With an app key it offers the rest.",
+    "An app key starts with fsa_ and is a backend secret: never put it in browser or mobile code, never print it, never commit it.",
+    "Make the person first with POST /v1/users, then send memory with POST /v1/memory/ingest and recall with POST /v1/memory/recall, naming the person in the X-Harny-User header.",
+    "Poll GET /v1/memory/ingest/{ingestionId} with the same X-Harny-User header until status is completed."
+  ]
+}

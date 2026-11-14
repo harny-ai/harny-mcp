@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "harny": {
+      "url": "https://mcp.harny.ai",
+      "headers": { "Authorization": "Bearer <your app key>" }
+    }
+  }
+}
