@@ -1,5 +1,7 @@
 # Harny MCP server
 
+[![Harny MCP connector](https://glama.ai/mcp/connectors/ai.harny/harness/badges/score.svg)](https://glama.ai/mcp/connectors/ai.harny/harness)
+
 Per-user memory, connected accounts, permitted actions and the action record for your agents.
 
 Harny gives the agent inside your app, for each user: a memory of that user that stays accurate as facts change, their connected accounts (mail, calendar, files, notes, chat), actions on those accounts inside permissions you set, and a record of every action. One API key, your own model.
