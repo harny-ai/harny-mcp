@@ -2,11 +2,21 @@
 
 [![Harny MCP connector](https://glama.ai/mcp/connectors/ai.harny/harness/badges/score.svg)](https://glama.ai/mcp/connectors/ai.harny/harness)
 
-Per-user memory, connected accounts, permitted actions and the action record for your agents.
-
-Harny gives the agent inside your app, for each user: a memory of that user that stays accurate as facts change, their connected accounts (mail, calendar, files, notes, chat), actions on those accounts inside permissions you set, and a record of every action. One API key, your own model.
+Harny gives every customer of your app their own AI agent, one that knows that customer and acts for them. This server gives your AI agent the tools: per-user memory that stays accurate as facts change, connected accounts, permitted actions and the record of every action. One API key, your own model.
 
 Server address: `https://mcp.harny.ai` (Streamable HTTP, hosted by Harny; nothing to install or run).
+
+## Try it
+
+```
+tools/list, no key                      -> provision_app (the only tool offered)
+ingest_text, with a person's key        {"content": "Nadia's Acme budget is 40k."}
+                                        -> "Text content ingested", status "ingested"
+assemble_context, with a person's key   {"query": "What is Nadia's Acme budget?"}
+                                        -> blocks[0].content: "Nadia's Acme budget is 40k."
+```
+
+A person's key (`fsk_`) comes from the `provision_user` tool.
 
 ## Connect
 
